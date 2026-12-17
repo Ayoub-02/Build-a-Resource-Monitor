@@ -9,7 +9,7 @@
   "dependencies": {
     "ws": "^8.18.2"
   },
-  "keywords": ["node", "freecodecamp"],
+  "keywords": ["node"],
   "license": "MIT",
   "type": "module"
 }
