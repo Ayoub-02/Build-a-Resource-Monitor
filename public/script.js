@@ -1,5 +1,3 @@
-// Helper functions - pre-provided. Do not modify.
-
 function updateMetrics({ loadAvg, freeMemMB, totalMemMB, memUsagePct }) {
   document.getElementById("mem-usage").textContent = memUsagePct;
   document.getElementById("free-mem").textContent = freeMemMB;
@@ -12,8 +10,6 @@ function updateMetrics({ loadAvg, freeMemMB, totalMemMB, memUsagePct }) {
 function setStatus(text) {
   document.getElementById("status").textContent = text;
 }
-
-// Your code below - create a WebSocket connection and handle events.
 
 const socket = new WebSocket("ws://localhost:3000");
 
